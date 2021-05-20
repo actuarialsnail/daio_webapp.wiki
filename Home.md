@@ -1,0 +1,1 @@
+Deployment on Heroku use: https://github.com/mars/create-react-app-buildpack.git
